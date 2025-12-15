@@ -30,7 +30,7 @@ public class SesEmailSender  implements EmailSenderGetway {
         try {
             this.amazonSimpleEmailService.sendEmail(requet);
         } catch (AmazonServiceException exception) {
-            throw new EmailServiceException("Failure while sending email", exception);
+            throw new EmailServiceException("Falha durante serviço do email", exception);
         }
 
     }
