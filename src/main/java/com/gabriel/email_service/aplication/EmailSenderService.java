@@ -4,6 +4,7 @@ import com.gabriel.email_service.adaptors.EmailSenderGetway;
 import com.gabriel.email_service.core.EmailSenderUseCase;
 import org.springframework.beans.factory.annotation.Autowired;
 
+
 public class EmailSenderService implements EmailSenderUseCase {
 
     private final EmailSenderGetway emailSenderGetway;
